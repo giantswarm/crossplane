@@ -9,6 +9,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Update architect to v10.21.0 and move the ATS tests from `pipenv` to `uv` (`tests/ats/pyproject.toml` and `uv.lock`), as app-test-suite 1.x needs them.
 - Add the `io.giantswarm.application.audience` and `io.giantswarm.application.managed` annotations to `Chart.yaml`, as the chart metadata standard requires: customers use Crossplane's APIs on management clusters, which Giant Swarm operates.
 
 ## [2.11.0] - 2026-10-29
